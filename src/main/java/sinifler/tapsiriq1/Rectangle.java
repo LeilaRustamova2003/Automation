@@ -1,5 +1,6 @@
 package sinifler.tapsiriq1;
-
+//Tapşırıq 1: Rectangle — width, height (private), constructor, getArea(),
+//getPerimeter(), isSquare(), printInfo(). Ölçü mənfi və ya sıfır olarsa, 1 qəbul edilsin.
 public class Rectangle {
     private double width;
     private double height;
