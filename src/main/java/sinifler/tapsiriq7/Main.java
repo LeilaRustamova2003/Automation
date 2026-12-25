@@ -1,6 +1,7 @@
 package sinifler.tapsiriq7;
 
 public class Main {
+
     public static void main(String[] args) {
         System.out.println(Config.BASE_URL);
         System.out.println(Config.TIMEOUT);
