@@ -3,6 +3,7 @@ package sinifler.tapsiriq8;
 //constructor və validate() metodu. Metod ilk tapılan xəta mesajını qaytarsın (boş
 //email, yanlış format, qısa şifrə), xəta yoxdursa "OK". main-də 4 fərqli LoginForm
 //obyekti ilə yoxlayın
+
 public class LoginForm {
     private String email;
     private String password;

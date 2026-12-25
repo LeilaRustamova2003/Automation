@@ -2,6 +2,7 @@ package sinifler.tapsiriq8;
 
 public class Main {
     public static void main(String[] args) {
+
         LoginForm form1 = new LoginForm("", "12345678");
         LoginForm form2 = new LoginForm("leilaexample.com", "12345678");
         LoginForm form3 = new LoginForm("leila@example.com", "123");
