@@ -1,7 +1,10 @@
-package sinifler.tapsiriq5;
+package sinifler.tapsiriq5_6;
 // Tapşırıq 5: Bug class-ı: id (avtomatik, static sayğacla), başlıq, severity
 //(CRITICAL/MAJOR/MINOR), status (OPEN ilə başlayır). Metodlar: assignTo(String
 //dev), resolve(), reopen() — reopen() yalnız RESOLVED statusundan mümkün olsun.
+
+// Tapşırıq 6: Bug[] massivi üzərində: açıq bug-ların sayı, CRITICAL açıq bug varsa
+//RELEASE BLOCKED, hər severity üzrə statistika
 public class Bug {
 
     //Statig saygac - her yeni bug yaraldiqda artir
@@ -49,5 +52,13 @@ public class Bug {
         System.out.println("Status: " + status);
         System.out.println("Developer: " + developer);
         System.out.println("------------------------");
+    }
+
+    public String getSeverity() {
+        return severity;
+    }
+
+    public String getStatus() {
+        return status;
     }
 }
